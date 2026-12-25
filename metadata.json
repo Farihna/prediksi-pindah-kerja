@@ -1,0 +1,110 @@
+{
+  "kategori": {
+    "jenis_kelamin": [
+      "Lainnya",
+      "Laki-laki",
+      "Perempuan",
+      "Unknown"
+    ],
+    "pengalaman_relevan": [
+      "Ada",
+      "Tidak ada"
+    ],
+    "status_kuliah": [
+      "Kuliah paruh waktu",
+      "Kuliah penuh waktu",
+      "Tidak kuliah",
+      "Unknown"
+    ],
+    "pendidikan": [
+      "S1",
+      "S2",
+      "S3",
+      "SD",
+      "SMA",
+      "Unknown"
+    ],
+    "jurusan": [
+      "Bisnis",
+      "Humaniora",
+      "Lainnya",
+      "STEM",
+      "Seni",
+      "Tanpa jurusan",
+      "Unknown"
+    ],
+    "ukuran_perusahaan": [
+      "10-49",
+      "100-500",
+      "1000-4999",
+      "10000+",
+      "50-99",
+      "500-999",
+      "5000-9999",
+      "<10",
+      "Unknown"
+    ],
+    "tipe_perusahaan": [
+      "LSM",
+      "Lainnya",
+      "Sektor publik",
+      "Startup berpendanaan",
+      "Startup tahap awal",
+      "Swasta (PT)",
+      "Unknown"
+    ]
+  },
+  "numerik": {
+    "indeks_pembangunan_kota": {
+      "min": 0.448,
+      "max": 0.9490000000000001,
+      "median": 0.903
+    },
+    "lama_pengalaman_thn": {
+      "min": 0.5,
+      "max": 21.0,
+      "median": 9.0
+    },
+    "jeda_pindah_kerja_thn": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 1.0
+    },
+    "jam_pelatihan": {
+      "min": 1.0,
+      "max": 470.0,
+      "median": 47.0
+    },
+    "skor_tes_awal": {
+      "min": 11.1,
+      "max": 100.0,
+      "median": 62.1
+    },
+    "jumlah_modul_selesai": {
+      "min": 0.0,
+      "max": 44.0,
+      "median": 6.0
+    },
+    "skor_kepuasan_kerja": {
+      "min": 30.0,
+      "max": 90.0,
+      "median": 69.3
+    },
+    "persentase_kenaikan_gaji": {
+      "min": 0.0,
+      "max": 20.0,
+      "median": 11.41
+    },
+    "jarak_rumah_ke_kantor_km": {
+      "min": 1.0,
+      "max": 60.0,
+      "median": 30.0
+    }
+  },
+  "metrik": {
+    "Accuracy": 0.822286012526096,
+    "Precision": 0.625,
+    "Recall": 0.7172774869109948,
+    "F1-Score": 0.6679668454412482
+  }
+}
