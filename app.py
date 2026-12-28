@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 from custom_transformers import IQRClipper  # noqa: F401 (wajib agar joblib bisa memuat pipeline)
 
-st.set_page_config(page_title="Prediksi Keinginan Pindah Kerja", page_icon="🧭", layout="wide")
+st.set_page_config(page_title="Prediksi Keinginan Pindah Kerja", layout="wide")
 
 
 @st.cache_resource
